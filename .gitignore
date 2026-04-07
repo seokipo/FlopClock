@@ -1,0 +1,17 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & System
+.vscode/
+.idea/
+.gemini/
+.antigravity/
+.DS_Store
+Thumbs.db
